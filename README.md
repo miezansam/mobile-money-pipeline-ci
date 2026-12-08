@@ -6,7 +6,7 @@
 ![Airflow](https://img.shields.io/badge/Apache_Airflow-2.9-red)
 ![Docker](https://img.shields.io/badge/Docker-✓-blue)                                                           
 
-Projet réalisé dans le cadre du Master 1 DATA-IA, module **Data Engennering**, à l'Université Polytechnique de Bingerville (UPB).
+Projet réalisé dans le cadre du Master 1 DATA-IA, module **Data Engineering**, à l'Université Polytechnique de Bingerville (UPB).
 
 ## Auteur
 
@@ -71,7 +71,7 @@ mobile-money-pipeline-ci/
 ## Installation
 ```bash
 # Cloner le repo
-git clone https://github.com/[VOTRE-NOM-UTILISATEUR]/mobile-money-pipeline-ci.git
+git clone https://github.com/miezansam/mobile-money-pipeline-ci.git
 cd mobile-money-pipeline-ci
 
 # Configurer les variables d'environnement
